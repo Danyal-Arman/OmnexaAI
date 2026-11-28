@@ -1,0 +1,39 @@
+.login-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  background-color: #f8f9fa;
+}
+
+.google-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 20px;
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #3c4043;
+  font: 500 14px Arial, sans-serif;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.google-button:hover {
+  background-color: #f8faff;
+  box-shadow: 0 1px 3px rgb(60 64 67 / 30%);
+}
+
+.google-button:focus-visible {
+  outline: 2px solid #4285f4;
+  outline-offset: 2px;
+}
+
+.google-icon {
+  width: 18px;
+  height: 18px;
+}
